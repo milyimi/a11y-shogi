@@ -60,14 +60,14 @@
 
 ## 技術スタック
 
-- **バックエンド**: Laravel 12.48.1, PHP 8.3.27
+- **バックエンド**: Laravel 13, PHP 8.3
 - **フロントエンド**: Blade テンプレート + Tailwind CSS + Vanilla JavaScript
 - **データベース**: SQLite
 - **AI エンジン**: 
   - PHP Minimax (depth=4, 500K transposition table, Alpha-Beta Pruning)
   - 外部エンジン: python-shogi 1.1.1, Fairy-Stockfish 11.1 (USI)
 - **テスト**: 下記「テスト体制」参照
-- **言語**: PHP 8.3.27, Python 3.11, JavaScript (Node.js + Puppeteer)
+- **言語**: PHP 8.3, Python 3.11, JavaScript (Node.js + Puppeteer)
 
 ## アクセシビリティ基準
 - **WCAG 2.1 AAA 準拠**（達成済み）

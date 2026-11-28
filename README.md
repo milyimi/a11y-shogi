@@ -77,7 +77,7 @@ a11y-shogiは、視覚障害・上肢障害・発達特性/学習障害・色覚
 
 | カテゴリ | 技術 |
 |---|---|
-| バックエンド | PHP 8.3.27, Laravel 12.48.1 |
+| バックエンド | PHP 8.3, Laravel 13 |
 | フロントエンド | Blade テンプレート, Vite 7.3.1, Vanilla JavaScript |
 | CSS | Tailwind CSS + カスタムCSS変数 |
 | データベース | SQLite |
